@@ -1,6 +1,8 @@
-# onlineResources_20261214
-Repository with the materials supporting publication </br></br>
-*Exploration on the genetics of long-lasting hearing function from high-coverage whole-genome sequencing data in semi-supercentenarians*
+# onlineResources_20261214 </br></br>
+Online resources including Supplementary Figures and Tables from the publication:
+
+*Exploration on the genetics of long-lasting hearing function from high-coverage whole-genome sequencing data in semi-supercentenarians* by Kwiatkowska et al 2026.<br/>
+[DOI to be updated]
 
 </br></br></br></br>
 
